@@ -1,0 +1,513 @@
+* {
+  box-sizing: border-box;
+}
+
+#container {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0px auto;
+}
+
+img {
+    max-width: 100%; height: auto; 
+    display:block; 
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: #9E2A2B;
+    background-image: url(portfolio_final_images-assets/images/polka_pattern.png);
+    margin: 0;    
+    padding: 0px;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+   
+  }
+  
+  
+  header {
+    padding: 15px 10% 15px 10%;
+    width: 100%;
+    position: fixed;
+    z-index: 5;
+  }
+  
+  #logo {
+    font-size: 17pt;
+    letter-spacing: 3px;
+    float:left;
+    margin: 0;
+    padding: 0;
+    vertical-align: baseline;
+  }
+  
+
+  nav ul {
+    font-size: 17pt;
+    letter-spacing: 3px;
+    float: right;
+    margin: 0;
+    padding: 0px;
+    list-style-type: none;
+  
+  }
+  
+  li {
+      display: inline;
+  }
+  
+  a {
+      color: #9E2A2B;
+      text-decoration: none;
+      margin: 0 15px;
+  }
+  
+  a:hover {
+      color: #CE6E6E;
+  }
+h1, h2, h3, p {
+    font-family: 'Poppins', sans-serif;
+    margin: 0px;
+}
+
+
+h1 {
+    font-size: 45pt;
+    line-height: 90px;
+    color: #9E2A2B;
+    font-weight: 900;
+}
+
+h1:hover {
+    color: #CE6E6E;
+}
+
+h2 {
+    text-align: center;
+    font-size: 37pt;
+    line-height: 57px;
+    color: #9E2A2B;
+    font-weight: 100;
+}
+
+h2:hover {
+    color: #CE6E6E;
+}
+
+h3 {
+    text-align: center;
+    font-size: 50pt;
+    line-height: 57px;
+    color: #9E2A2B;
+    font-weight: 900;
+}
+
+h3:hover {
+    color: #CE6E6E;
+}
+
+p {
+    text-align: left;
+    font-size: 13pt;
+    line-height: 35px;
+    color: #9E2A2B;
+    font-weight: lighter;
+}
+
+
+
+#hero {
+    float: right;
+    width: 100%;
+    padding-top: 150px;
+}
+
+#hero .hero_header {
+    float: right;
+    width: 35%;
+    margin-right: 10%;
+    margin-top: 5%;
+}
+
+.hero_header p {
+    float: left;
+
+}
+
+
+
+#bear {
+    width: 35%;
+    float: left;
+    padding-top: 45px;
+    margin-left: 15%;
+    margin-bottom: 30%;
+}
+
+
+#project{
+    float: left;
+    margin: 0px 10% 8% 10%;
+}
+
+.twocol {
+    float: left;
+    padding: 35px;
+    width: 50%;
+}
+
+.threecol {
+    float: center;
+    padding: 55px;
+    width: 50%;
+    font-size: 55pt;
+}
+
+.twocol a {
+    float:left;
+    width:100%;
+    height: 100%;
+    position:relative;
+    font-size: 31pt;
+    line-height: 45px;
+    color: #9E2A2B;
+    font-weight: 700;
+}
+
+
+
+.twocol p {
+    float:left;
+    width:100%;
+    height:100%;
+    position:relative;
+    font-size: 23pt;
+    line-height: 37px;
+    color: #520204;
+    font-weight: 400;
+    text-align: center;
+}
+
+#hover_subhead{
+    float:left;
+    width:100%;
+    height:100%;
+    position:relative;
+    font-size: 25pt;
+    line-height: 28px;
+    color: #520204;
+    font-weight: 400;
+    text-align: center;
+}
+
+.twocol a .overlay {
+    position:absolute;
+    z-index: 9;
+    top:0px;
+    width:100%;
+    height:100%;
+    background-color: #feca69;
+    display:none;
+}
+
+.twocol a:hover .overlay {
+    display:block;
+}
+
+.twocol a .overlay span {
+    padding-top: 39%;
+    float:left;
+    text-align:center;
+    width:100%;
+}
+
+.twocol img {
+    width:100%;
+}
+
+#hover_type{
+    float:left;
+    width:100%;
+    height:100%;
+    text-align: center;
+    padding-top:190px;
+}
+
+.footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0px 15px 0px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    z-index: 5;
+}
+
+.twocol2 {
+    float: left;
+    width: 50%;
+    text-align: center;
+}
+  
+#buttons {
+    float: left;
+    width: 100%;
+    padding-bottom: 118px;
+    padding-left: 585px;
+    font-weight: 600;
+    font-size: 30px;
+    text-transform: uppercase;
+}
+
+
+
+
+
+/****project detail page****/
+
+#project_intro{
+    
+    padding: 130px 10% 15px 10%;
+    width: 100%;
+}
+
+#project_intro h3{
+    margin-bottom: 10px;
+}
+
+#project_intro h2{
+    margin-bottom: 30px;
+}
+
+
+#project_intro p{
+    float: center;
+    padding-top: 20px;
+    padding-left: 19%;
+    padding-right: 10%;
+    width: 90%;
+}
+
+#project_photos{
+    float: center;
+    margin-left: 11%;
+    padding-top: 20px;
+    padding-bottom: 80px;
+    padding-left: 10%;
+    padding-right: 10%;
+    width: 80%;
+}
+
+
+/*tablet************************/
+@media (max-width:1024px) {
+    #hero {
+    padding-top: 110px;
+    }  
+    
+    #hero .hero_header {
+    margin-bottom: 90px;
+    margin-top: 80px;
+    text-align: center;
+    width: 80%;
+    }
+
+    .hero_header p{
+        float: left;
+        width: 100%;
+    }
+    
+    #bear {
+        width: 100%;
+        float: center;
+        margin-left:0%;
+        margin-bottom: 0px;
+        }
+
+    
+ 
+    
+    #work{
+    margin: 120px 20% 130px 20%;
+    }
+    
+    #project_intro p{
+     width: 100%; 
+    }
+
+    
+    #hero h1 {
+        font-size: 45px;
+    }
+        #bear {
+        width: 100%;
+    }
+    
+    .twocol a .overlay span {
+    padding:30px;
+    }
+    
+    .twocol a {
+        float:center;
+        width:100%;
+        height: 100%;
+        position:relative;
+        font-size: 25pt;
+        line-height: 35px;
+        color: #9E2A2B;
+        font-weight: 700;
+    }
+    
+    
+    
+    .twocol p {
+        float:center;
+        width:100%;
+        height:100%;
+        position:relative;
+        font-size: 17pt;
+        line-height: 21px;
+        color: #520204;
+        font-weight: 400;
+        text-align: center;
+    }
+}
+
+
+/*tablet************************/
+@media (max-width: 890px) {
+    #hero {
+        padding-top: 110px;
+        }  
+        
+        #hero .hero_header {
+        margin-bottom: 90px;
+        margin-top: 80px;
+        text-align: center;
+        width: 80%;
+        }
+    
+        .hero_header p{
+            float: left;
+            width: 100%;
+        }
+    
+    #bear {
+    width: 100%;
+    float: center;
+    margin-left:0%;
+    margin-bottom: 0px;
+    }
+    
+    .twocol {
+    padding: 50px;
+    width: 80%;
+    }
+    
+    #work{
+    margin: 80px 10% 80px 10%;
+    }
+    
+    #project_intro p{
+     width: 100%; 
+    }
+
+    
+    #hero h1 {
+        font-size: 45pt;
+    }
+
+    
+    .twocol a .overlay span {
+    padding-top:45px;
+    }
+    
+    .twocol a {
+        float:center;
+        width:100%;
+        height: 100%;
+        position:relative;
+        font-size: 19pt;
+        line-height: 25px;
+        color: #9E2A2B;
+        font-weight: 700;
+    }
+    
+    
+    
+    .twocol p {
+        float:center;
+        width:100%;
+        height:100%;
+        position:relative;
+        font-size: 11pt;
+        line-height: 15px;
+        color: #520204;
+        font-weight: 400;
+        text-align: center;
+    }
+    
+}
+
+/*MOBILE************************/
+@media (max-width: 375px) {
+    
+    #hero {
+    padding-top: 80px;
+    } 
+    
+    
+    body{
+        font-size: 12px;
+        line-height: 20px;
+    }
+    
+    #bear {
+        width: 100%;
+        float: center;
+        margin-left:0%;
+        margin-bottom: 0px;
+        }
+
+    .twocol {
+    width: 100%;  
+    }
+    
+    #work{
+    margin: 50px 10% 90px 10%;
+    }
+    
+    #project_photos{
+    float: left;
+    width: 100%;
+    margin: 0px;
+}
+
+    h1{
+        font-size: 15pt;
+        line-height: 75px;
+    }
+    
+    h2 {
+    font-size: 18pt;
+    line-height: 25px;
+}
+
+    
+    #project_intro{
+       margin: 180px 0px 0px 10%; 
+    }
+    
+     #project_intro h2{
+      margin-bottom: 15px;
+    }
+    
+
+    #project_intro p{
+     width: 100%;
+    }
+
+    
+}
